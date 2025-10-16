@@ -1,4 +1,4 @@
-### 🧩 Ejemplo de Ejercicio
+### 🧩 Ejemplo de la estructura
 
 #### 📝 Preguntas a responder
 Texto explicativo de las preguntas.  
@@ -191,3 +191,4 @@ Los **10 productos con mayor cantidad de unidades vendidas** y su posición dent
 
 #### 🧾 Script SQL completo
 ![img_10.png](img_10.png)
+
